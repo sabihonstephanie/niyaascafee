@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu - Niyaa's Café</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body class="menu-page">
+
+    <audio autoplay loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="header">
+        <img src="logo.png" class="logo-header">
+        <h1>Niyaa's Café Menu</h1>
+    </div>
+
+    <div id="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <div class="tab-container">
+        <button class="tab-btn active" onclick="openCategory('coffee')">☕ Coffee</button>
+        <button class="tab-btn" onclick="openCategory('cakes')">🍰 Cakes</button>
+        <button class="tab-btn" onclick="openCategory('soda')">🥤 Soda Bar</button>
+        <button class="tab-btn" onclick="openCategory('icecream')">🍨 Ice Cream</button>
+    </div>
+
+    <div class="menu-overlay">
+        
+        <div id="coffee" class="menu-section active-section">
+            <h2>Coffee ☕</h2>
+            <div class="menu-row">
+                <div class="img-box">
+                    <img src="cafe.jpg" alt="Coffee Menu">
+                </div>
+                <div class="bubble-list">
+                    <details class="bubble">
+                        <summary>Iced Vanilla Latte — ₱120</summary>
+                        <p class="desc">A classic smooth and creamy iced coffee with a sweet vanilla twist.</p>
+                        <ul><li>espresso • milk • ice • vanilla syrup (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Spanish Latte — ₱130</summary>
+                        <p class="desc">Sweeter than a traditional latte, made with textured milk and condensed cream.</p>
+                        <ul><li>espresso • milk • ice • cream (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Coconut Latte — ₱150</summary>
+                        <p class="desc">An espresso drink infused with tropical coconut flavors for a refreshing kick.</p>
+                        <ul><li>espresso • coconut milk • ice • coconut syrup (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Cherry Bumble Coffee — ₱120</summary>
+                        <p class="desc">An exciting layered drink mixing tart cherry juice with rich espresso.</p>
+                        <ul><li>cherry juice • espresso • ice (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Orange Bumble Coffee — ₱120</summary>
+                        <p class="desc">A citrusy and bold combination of fresh orange juice topped with espresso.</p>
+                        <ul><li>orange juice • espresso • ice (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Blueberry Cream Cold Brew — ₱120</summary>
+                        <p class="desc">Smooth cold brew coffee sweetened with rich blueberry jam and milk.</p>
+                        <ul><li>cold brew coffee • blueberry jam • milk • ice (400 ML)</li></ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Strawberry Matcha — ₱120</summary>
+                        <p class="desc">Earthy matcha green tea layered over sweet strawberry jam and ice cream.</p>
+                        <ul><li>matcha tea • milk • strawberry jam • ice • cream (400 ML)</li></ul>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <div id="cakes" class="menu-section">
+            <h2>Cakes 🍰</h2>
+            <div class="menu-row">
+                <div class="img-box">
+                    <img src="cake.jpg" alt="Cakes Menu">
+                </div>
+                <div class="bubble-list">
+                    <details class="bubble">
+                        <summary>Lovely Bacon and Eggs — ₱99</summary>
+                        <p class="desc">A cute, sweet-and-savory pastry snack perfect for breakfast or dessert lovers.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Heart Cookies — ₱70</summary>
+                        <p class="desc">Beautifully baked, buttery, heart-shaped cookies decorated with love.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Lovely Chocolate Candy Cookies — ₱70</summary>
+                        <p class="desc">Rich chocolate cookies loaded with sweet chocolate candies inside.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Lovely Jam Cookies — ₱70</summary>
+                        <p class="desc">Classic shortbread cookies with a sweet, vibrant jam filling at the center.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Lovely Cake Pops — ₱60</summary>
+                        <p class="desc">Bite-sized cake balls on a stick, dipped in premium pink icing coat.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Strawberry Swirl Cheesecake — ₱220</summary>
+                        <p class="desc">Velvety smooth cheesecake swirled with a fresh, sweet strawberry glaze.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Valentine's Cake — ₱199</summary>
+                        <p class="desc">A romantic pink roll cake featuring a sweet hidden heart design inside every slice.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Chocolate Dipped Strawberries — ₱199</summary>
+                        <p class="desc">Fresh, juicy strawberries dipped generously into rich dark and milk chocolate.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Heart Cookie Cake — ₱220</summary>
+                        <p class="desc">A large, shareable cookie baked into a heart shape and piped with icing.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Heart Cake — ₱220</summary>
+                        <p class="desc">An elegant and aesthetic mini heart-shaped cake layered with premium pink cream frosting.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Pink Hot Chocolate — ₱99</summary>
+                        <p class="desc">A cozy, magical hot chocolate drink made pink and topped with creamy froth.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Strawberry Cream Cappuccino — ₱99</summary>
+                        <p class="desc">Foamy espresso cappuccino infused with a delightful hint of sweet strawberry cream.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <div id="soda" class="menu-section">
+            <h2>Soda Bar Menu 🥤</h2>
+            <div class="menu-row">
+                <div class="img-box">
+                    <img src="soda.jpg" alt="Soda Bar Menu">
+                </div>
+                <div class="bubble-list">
+                    <details class="bubble">
+                        <summary>Sunny Fizz — ₱110</summary>
+                        <p class="desc">A bright tropical splash with a refreshing coconut cream touch.</p>
+                        <ul>
+                            <li>Sprite</li>
+                            <li>Tropical Fruit Syrup drizzle</li>
+                            <li>1 tbsp Mango Puree</li>
+                            <li>Coconut Creamer</li>
+                            <li>Lime Wedge (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Peach Perfection — ₱115</summary>
+                        <p class="desc">A sweet southern peach twist blended into your favorite dark cola.</p>
+                        <ul>
+                            <li>Dr Pepper or Coke</li>
+                            <li>Peach Syrup drizzle</li>
+                            <li>Splash of Half & Half + Whipped Cream</li>
+                            <li>Peach Slices (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Berry Delight — ₱115</summary>
+                        <p class="desc">An ultimate berry burst mix with a smooth splash of heavy cream.</p>
+                        <ul>
+                            <li>Dr Pepper or Pepsi</li>
+                            <li>Raspberry Syrup drizzle</li>
+                            <li>Splash of Cream + Raspberries</li>
+                            <li>Blueberries (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Island Cream — ₱120</summary>
+                        <p class="desc">Exotic coconut and pineapple syrup notes swirled perfectly into classic cola.</p>
+                        <ul>
+                            <li>Coke</li>
+                            <li>Coconut & Pineapple Syrups drizzle</li>
+                            <li>Splash of Cream</li>
+                            <li>Whipped Cream & Cherry (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Fuzzy Melon — ₱110</summary>
+                        <p class="desc">A vibrant, neon green melon soda loaded with fluffy whipped cream topping.</p>
+                        <ul>
+                            <li>Mountain Dew</li>
+                            <li>Watermelon Syrup</li>
+                            <li>Splash of Half & Half + Whipped Cream</li>
+                            <li>Watermelon (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Creamy Cola — ₱105</summary>
+                        <p class="desc">The nostalgic taste of smooth vanilla syrup infused beautifully into a rich cold cola.</p>
+                        <ul>
+                            <li>Coke</li>
+                            <li>Vanilla Syrup drizzle</li>
+                            <li>Splash of Cream</li>
+                            <li>Whipped Cream & Cherry (optional)</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Coconut Lime Breeze — ₱110</summary>
+                        <p class="desc">A zesty lime drink made rich and tropical with heavy coconut creamer syrups.</p>
+                        <ul>
+                            <li>Sprite</li>
+                            <li>Coconut & Lime Syrups</li>
+                            <li>Coconut Creamer</li>
+                            <li>Lime Wedge</li>
+                        </ul>
+                    </details>
+                    <details class="bubble">
+                        <summary>Strawberry Cream — ₱110</summary>
+                        <p class="desc">A luscious pink sparkling dessert soda loaded with real strawberry drizzle syrup.</p>
+                        <ul>
+                            <li>Sprite</li>
+                            <li>Strawberry Syrup drizzle</li>
+                            <li>Splash of Half & Half</li>
+                            <li>Whipped Cream & Strawberry (optional)</li>
+                        </ul>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <div id="icecream" class="menu-section">
+            <h2>Ice Cream Menu 🍨</h2>
+            <div class="menu-row">
+                <div class="img-box">
+                    <img src="icecream.jpg" alt="Ice Cream Menu">
+                </div>
+                <div class="bubble-list">
+                    <details class="bubble">
+                        <summary>Cotton Candy Sky — ₱85</summary>
+                        <p class="desc">Blue + pink swirl flavor profile; truly tastes just like childhood memories.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Strawberry Daydream — ₱85</summary>
+                        <p class="desc">An instantly calming scoop packed with rich strawberry goodness.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Mint Mirage — ₱85</summary>
+                        <p class="desc">Cool + crisp mint leaves flavor base; perfectly clears your busy mind.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Golden Waffle Glow — ₱90</summary>
+                        <p class="desc">Sweet caramelized waffle crunch pieces that give electric energy boosts!</p>
+                    </details>
+
+                    <div class="menu-sub-title">✨ Special Cones ✨</div>
+                    <details class="bubble">
+                        <summary>Candyglass Cone — +₱30</summary>
+                        <p class="desc">Features a glass-smooth fine texture made from beautiful candy artisan finish.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Sprinkle Crown Cone — +₱35</summary>
+                        <p class="desc">Dipped in premium edible gold-gift sprinkles, beautifully and edibly perfected.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Waffle Bloom Cone — +₱30</summary>
+                        <p class="desc">Slow-baked golden cookie artisan cones shaped into beautiful flower bloom shapes.</p>
+                    </details>
+
+                    <div class="menu-sub-title">✨ Sundaes & Extras ✨</div>
+                    <details class="bubble">
+                        <summary>The Candyland Castle — ₱150</summary>
+                        <p class="desc">An extravagant sundae piled up with 1-inch premium artisan candies like a sweet mini vortex.</p>
+                    </details>
+                    <details class="bubble">
+                        <summary>Fizzberry Soda — ₱120</summary>
+                        <p class="desc">A bubbly, magical sparkling fruit juice blend that shifts and changes color beautifully as you sip.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function openCategory(categoryName) {
+            var sections = document.getElementsByClassName("menu-section");
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].classList.remove("active-section");
+            }
+            
+            var buttons = document.getElementsByClassName("tab-btn");
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove("active");
+            }
+            
+            document.getElementById(categoryName).classList.add("active-section");
+            event.currentTarget.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
